@@ -11,7 +11,6 @@ import 'leaflet.markercluster/dist/leaflet.markercluster';
 Vue.config.productionTip = false;
 Vue.use(VueAxios, axios);
 
-
 new Vue({
   render: h => h(App),
 }).$mount('#app');
